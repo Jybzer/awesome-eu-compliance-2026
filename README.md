@@ -47,6 +47,7 @@
   npx facturcheck --pdp
   npx facturcheck --eu
   ```
+* **[`eu-einvoice-reader`](https://github.com/docfaro-com/eu-einvoice-reader)** — MIT TypeScript library and CLI for local inspection of XRechnung, ZUGFeRD / Factur-X, Peppol BIS / UBL 2.1, FatturaPA, Facturae and KSeF FA(3) files; its EN 16931 / XRechnung pre-checks return rule IDs, fix hints and CI exit codes without uploading invoice files. It does not run the official XSD or Schematron and does not verify signatures.
 * **[Official Registered PDP / PA Platforms Directory](https://facturcheck.jybzer.workers.dev/pdp)** — Compare Pennylane, Indy, Tiime, Qonto, Shine, Sellsy, Abby, and Freebe by business status (micro-entrepreneur, SASU/EURL, retail, accounting firm).
 * **[Sovereign European Replacements for US SaaS](https://facturcheck.jybzer.workers.dev/outil-eu/infomaniak-ksuite)** — Side-by-side GDPR & jurisdiction audits replacing Google Workspace, Microsoft 365, Notion, Dropbox, Slack, and DocuSign with European & Swiss leaders (**Infomaniak kSuite**, Proton, Mistral, Brevo, Yousign).
 
